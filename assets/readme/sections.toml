@@ -1,0 +1,33 @@
+theme = "paper"
+accent_dark = "#8fe3c0"
+accent_light = "#1d6a4f"
+
+[[sections]]
+stem = "sec-01"
+index = "01"
+title = "Overview & Teaser"
+kicker = "SECTION I · OVERVIEW"
+
+[[sections]]
+stem = "sec-02"
+index = "02"
+title = "Method & Architecture"
+kicker = "SECTION II · ARCHITECTURE"
+
+[[sections]]
+stem = "sec-03"
+index = "03"
+title = "Empirical Results"
+kicker = "SECTION III · BENCHMARKS"
+
+[[sections]]
+stem = "sec-04"
+index = "04"
+title = "Reproduction"
+kicker = "SECTION IV · REPRODUCE"
+
+[[sections]]
+stem = "sec-05"
+index = "05"
+title = "Codebase Map & Citation"
+kicker = "SECTION V · APPENDIX"

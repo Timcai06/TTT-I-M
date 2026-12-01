@@ -1,0 +1,27 @@
+{
+  "metrics": [
+    { "key": "glb_mib", "label": "GLB (MiB)", "higher_is_better": false, "decimals": 2 },
+    { "key": "saved_pct", "label": "Disk %", "higher_is_better": true, "decimals": 1 },
+    { "key": "indirect_pct", "label": "RGB %", "higher_is_better": true, "decimals": 1 },
+    { "key": "orm_pct", "label": "ORM %", "higher_is_better": true, "decimals": 1 }
+  ],
+  "rows": [
+    {
+      "method": "Mat-Opt Raw (n=96)",
+      "values": { "glb_mib": 63.94, "saved_pct": 0.0, "indirect_pct": 0.0, "orm_pct": 0.0 }
+    },
+    {
+      "method": "Web-Ref Raw (n=130)",
+      "values": { "glb_mib": 86.54, "saved_pct": 0.0, "indirect_pct": 0.0, "orm_pct": 0.0 }
+    },
+    {
+      "method": "Web-Ref KTX2 (n=130)",
+      "values": { "glb_mib": 59.04, "saved_pct": 31.8, "indirect_pct": 79.7, "orm_pct": -8.7 }
+    },
+    {
+      "method": "Mat-Opt KTX2 (n=96)",
+      "ours": true,
+      "values": { "glb_mib": 26.61, "saved_pct": 58.4, "indirect_pct": 85.7, "orm_pct": 34.6 }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+theme = "paper"
+eyebrow_left = "SYSTEM ARCHITECTURE · MONOREPO ARTIFACT"
+eyebrow_right = "LANDING (VITE) + STUDIO (NEXT)"
+title_serif = "TTT I M"
+title_sep = ":"
+title_sans = "PLATFORM"
+subtitle = "Dual-Runtime Portfolio Monorepo · Leased WebGL & Guards"
+authors = "Tim Cai · github.com/Timcai06/TTT-I-M · Node 24 · npm 11.11"
+accent_dark = "#8fe3c0"
+accent_light = "#1d6a4f"
+svg_title = "TTT I M: PLATFORM — Dual-Runtime Portfolio Monorepo with Leased WebGL and Static Guards"
+
+[[colophon]]
+label = "WORKSPACES"
+value = "2 apps · 2 shared packages"
+
+[[colophon]]
+label = "RUNTIMES"
+value = "Vite 8 R3F + Next 16 RSC"
+
+[[colophon]]
+label = "VERIFICATION"
+value = "248 unit · 11 guards · 20 e2e"
+
+[[kpis]]
+value = "248 / 248"
+label = "UNIT TESTS PASS"
+
+[[kpis]]
+value = "11 / 11"
+label = "STATIC GUARDS"
+
+[[kpis]]
+value = "4.0x"
+label = "KTX2 VRAM SAVED"
+
+[[kpis]]
+value = "46.2 KB"
+label = "EAGER HERO GZ"

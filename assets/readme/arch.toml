@@ -1,0 +1,134 @@
+theme = "paper"
+plate = "FIG. 2 — DUAL-RUNTIME MONOREPO TOPOLOGY"
+rev = "REV · @{sha}"
+title = "TTT I M Platform Architecture"
+desc = "Cross-zone Vercel routing, isolated Landing and Studio runtimes, shared contracts, offline 3D/film asset pipelines, and external API boundary"
+layout = "strata"
+width = 760
+source = "deps.py + platform-guards @{sha}"
+accent_dark = "#8fe3c0"
+accent_light = "#1d6a4f"
+
+[[layers]]
+id = "edge"
+label = "EDGE"
+
+[[layers]]
+id = "apps"
+label = "RUNTIMES"
+boundary = true
+
+[[layers]]
+id = "shared"
+label = "SHARED"
+
+[[layers]]
+id = "offline"
+label = "OFFLINE"
+
+[[nodes]]
+id = "vercel"
+label = "vercel.json"
+layer = "edge"
+accent = true
+note = "canonical origin"
+
+[[nodes]]
+id = "landing"
+label = "apps/landing"
+layer = "apps"
+accent = true
+volume = 40373
+note = "Vite 8 · 8 chapters · R3F"
+
+[[nodes]]
+id = "studio"
+label = "apps/studio"
+layer = "apps"
+volume = 1238
+note = "Next 16 RSC · 0 WebGL"
+
+[[nodes]]
+id = "tokens"
+label = "tokens + KTX2"
+layer = "shared"
+volume = 4026
+note = "CSS vars · 39.2 MiB GLB"
+
+[[nodes]]
+id = "content"
+label = "packages/content"
+layer = "shared"
+volume = 2985
+note = "typed repo + LRU"
+
+[[nodes]]
+id = "tools"
+label = "tools/3d + films"
+layer = "offline"
+volume = 12619
+note = "Blender + Remotion"
+
+[[nodes]]
+id = "ext"
+label = "GitHub + Vercel"
+layer = "offline"
+external = true
+note = "bounded API"
+
+[[edges]]
+from = "vercel"
+to = "landing"
+kind = "sync"
+weight = 2
+critical = true
+
+[[edges]]
+from = "vercel"
+to = "studio"
+kind = "sync"
+weight = 2
+label = "/_next/* /blog"
+
+[[edges]]
+from = "landing"
+to = "tokens"
+kind = "sync"
+weight = 2
+critical = true
+label = "KTX2 + vars"
+
+[[edges]]
+from = "landing"
+to = "content"
+kind = "sync"
+weight = 2
+critical = true
+label = "sync all()"
+
+[[edges]]
+from = "studio"
+to = "content"
+kind = "sync"
+weight = 2
+label = "async list()"
+
+[[edges]]
+from = "studio"
+to = "tokens"
+kind = "sync"
+weight = 1
+
+[[edges]]
+from = "tools"
+to = "tokens"
+kind = "write"
+weight = 2
+label = "BasisU"
+
+[[edges]]
+from = "content"
+to = "ext"
+kind = "async"
+weight = 1
+label = "LRU API"

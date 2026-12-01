@@ -1,0 +1,281 @@
+{
+  "assets": {
+    "assets/readme/ablation-chunks-dark.svg": {
+      "captured_at": "2026-12-01T08:33:02+00:00",
+      "cmd": "paper_plot.py bars '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme/chunks_bars.json' --out '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme' --stem ablation-chunks --repo '/Users/tim/DEV/TTT I'\"'\"'M/portfolio'",
+      "commit": "6073542",
+      "inputs": [
+        {
+          "path": "assets/readme/chunks_bars.json",
+          "sha256_8": "8067c284"
+        }
+      ],
+      "legacy": false,
+      "note": "paper_plot bars",
+      "sha256_8": "943d7c22"
+    },
+    "assets/readme/ablation-chunks-light.svg": {
+      "captured_at": "2026-12-01T08:33:02+00:00",
+      "cmd": "paper_plot.py bars '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme/chunks_bars.json' --out '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme' --stem ablation-chunks --repo '/Users/tim/DEV/TTT I'\"'\"'M/portfolio'",
+      "commit": "6073542",
+      "inputs": [
+        {
+          "path": "assets/readme/chunks_bars.json",
+          "sha256_8": "8067c284"
+        }
+      ],
+      "legacy": false,
+      "note": "paper_plot bars",
+      "sha256_8": "ce52ed82"
+    },
+    "assets/readme/arch-dark.svg": {
+      "captured_at": "2026-12-01T10:46:18+00:00",
+      "cmd": "cartograph.py '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme/arch.toml' --out '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme' --stem arch --repo '/Users/tim/DEV/TTT I'\"'\"'M/portfolio'",
+      "commit": "6073542",
+      "inputs": [
+        {
+          "path": "assets/readme/arch.toml",
+          "sha256_8": "64a4a2d3"
+        }
+      ],
+      "legacy": false,
+      "note": "cartograph strata (paper)",
+      "sha256_8": "2848e8db"
+    },
+    "assets/readme/arch-light.svg": {
+      "captured_at": "2026-12-01T10:46:18+00:00",
+      "cmd": "cartograph.py '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme/arch.toml' --out '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme' --stem arch --repo '/Users/tim/DEV/TTT I'\"'\"'M/portfolio'",
+      "commit": "6073542",
+      "inputs": [
+        {
+          "path": "assets/readme/arch.toml",
+          "sha256_8": "64a4a2d3"
+        }
+      ],
+      "legacy": false,
+      "note": "cartograph strata (paper)",
+      "sha256_8": "90ec570e"
+    },
+    "assets/readme/fig1-survey-dark.png": {
+      "captured_at": "2026-12-01T08:46:03+00:00",
+      "cmd": "conda run -n mathmodel python assets/readme/plot_empirical_survey.py",
+      "commit": "6073542",
+      "inputs": [
+        {
+          "path": "assets/readme/plot_empirical_survey.py",
+          "sha256_8": "96729f05"
+        },
+        {
+          "path": "output/material-optimization/final.glb.compression.json",
+          "sha256_8": "af4261b3"
+        },
+        {
+          "path": "output/web-refinement/candidate.glb.compression.json",
+          "sha256_8": "1de3e937"
+        },
+        {
+          "path": "output/material-optimization/asset-stats.json",
+          "sha256_8": "33422986"
+        }
+      ],
+      "legacy": false,
+      "note": "local conda mathmodel dual-theme 2-panel scientific survey",
+      "sha256_8": "cc39d12b"
+    },
+    "assets/readme/fig1-survey-light.png": {
+      "captured_at": "2026-12-01T08:46:03+00:00",
+      "cmd": "conda run -n mathmodel python assets/readme/plot_empirical_survey.py",
+      "commit": "6073542",
+      "inputs": [
+        {
+          "path": "assets/readme/plot_empirical_survey.py",
+          "sha256_8": "96729f05"
+        },
+        {
+          "path": "output/material-optimization/final.glb.compression.json",
+          "sha256_8": "af4261b3"
+        },
+        {
+          "path": "output/web-refinement/candidate.glb.compression.json",
+          "sha256_8": "1de3e937"
+        },
+        {
+          "path": "output/material-optimization/asset-stats.json",
+          "sha256_8": "33422986"
+        }
+      ],
+      "legacy": false,
+      "note": "local conda mathmodel dual-theme 2-panel scientific survey",
+      "sha256_8": "1eefd37a"
+    },
+    "assets/readme/hero-dark.svg": {
+      "captured_at": "2026-12-01T10:43:39+00:00",
+      "cmd": "masthead.py '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme/hero.toml' --out '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme' --stem hero --repo '/Users/tim/DEV/TTT I'\"'\"'M/portfolio'",
+      "commit": "6073542",
+      "inputs": [
+        {
+          "path": "assets/readme/hero.toml",
+          "sha256_8": "ee899e86"
+        }
+      ],
+      "legacy": false,
+      "note": "masthead (paper)",
+      "sha256_8": "f5730bac"
+    },
+    "assets/readme/hero-light.svg": {
+      "captured_at": "2026-12-01T10:43:39+00:00",
+      "cmd": "masthead.py '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme/hero.toml' --out '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme' --stem hero --repo '/Users/tim/DEV/TTT I'\"'\"'M/portfolio'",
+      "commit": "6073542",
+      "inputs": [
+        {
+          "path": "assets/readme/hero.toml",
+          "sha256_8": "ee899e86"
+        }
+      ],
+      "legacy": false,
+      "note": "masthead (paper)",
+      "sha256_8": "5b14bcb0"
+    },
+    "assets/readme/sec-01-dark.svg": {
+      "captured_at": "2026-12-01T08:28:05+00:00",
+      "cmd": "section_plate.py '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme/sections.toml' --out '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme' --repo '/Users/tim/DEV/TTT I'\"'\"'M/portfolio'",
+      "commit": "6073542",
+      "inputs": [
+        {
+          "path": "assets/readme/sections.toml",
+          "sha256_8": "478b7ea8"
+        }
+      ],
+      "legacy": false,
+      "note": "section plates (paper)",
+      "sha256_8": "ba82a758"
+    },
+    "assets/readme/sec-01-light.svg": {
+      "captured_at": "2026-12-01T08:28:05+00:00",
+      "cmd": "section_plate.py '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme/sections.toml' --out '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme' --repo '/Users/tim/DEV/TTT I'\"'\"'M/portfolio'",
+      "commit": "6073542",
+      "inputs": [
+        {
+          "path": "assets/readme/sections.toml",
+          "sha256_8": "478b7ea8"
+        }
+      ],
+      "legacy": false,
+      "note": "section plates (paper)",
+      "sha256_8": "d0f99f6a"
+    },
+    "assets/readme/sec-02-dark.svg": {
+      "captured_at": "2026-12-01T08:28:05+00:00",
+      "cmd": "section_plate.py '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme/sections.toml' --out '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme' --repo '/Users/tim/DEV/TTT I'\"'\"'M/portfolio'",
+      "commit": "6073542",
+      "inputs": [
+        {
+          "path": "assets/readme/sections.toml",
+          "sha256_8": "478b7ea8"
+        }
+      ],
+      "legacy": false,
+      "note": "section plates (paper)",
+      "sha256_8": "623c475d"
+    },
+    "assets/readme/sec-02-light.svg": {
+      "captured_at": "2026-12-01T08:28:05+00:00",
+      "cmd": "section_plate.py '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme/sections.toml' --out '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme' --repo '/Users/tim/DEV/TTT I'\"'\"'M/portfolio'",
+      "commit": "6073542",
+      "inputs": [
+        {
+          "path": "assets/readme/sections.toml",
+          "sha256_8": "478b7ea8"
+        }
+      ],
+      "legacy": false,
+      "note": "section plates (paper)",
+      "sha256_8": "9b6b8370"
+    },
+    "assets/readme/sec-03-dark.svg": {
+      "captured_at": "2026-12-01T08:28:05+00:00",
+      "cmd": "section_plate.py '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme/sections.toml' --out '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme' --repo '/Users/tim/DEV/TTT I'\"'\"'M/portfolio'",
+      "commit": "6073542",
+      "inputs": [
+        {
+          "path": "assets/readme/sections.toml",
+          "sha256_8": "478b7ea8"
+        }
+      ],
+      "legacy": false,
+      "note": "section plates (paper)",
+      "sha256_8": "77dfa417"
+    },
+    "assets/readme/sec-03-light.svg": {
+      "captured_at": "2026-12-01T08:28:05+00:00",
+      "cmd": "section_plate.py '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme/sections.toml' --out '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme' --repo '/Users/tim/DEV/TTT I'\"'\"'M/portfolio'",
+      "commit": "6073542",
+      "inputs": [
+        {
+          "path": "assets/readme/sections.toml",
+          "sha256_8": "478b7ea8"
+        }
+      ],
+      "legacy": false,
+      "note": "section plates (paper)",
+      "sha256_8": "49d8c898"
+    },
+    "assets/readme/sec-04-dark.svg": {
+      "captured_at": "2026-12-01T08:28:05+00:00",
+      "cmd": "section_plate.py '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme/sections.toml' --out '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme' --repo '/Users/tim/DEV/TTT I'\"'\"'M/portfolio'",
+      "commit": "6073542",
+      "inputs": [
+        {
+          "path": "assets/readme/sections.toml",
+          "sha256_8": "478b7ea8"
+        }
+      ],
+      "legacy": false,
+      "note": "section plates (paper)",
+      "sha256_8": "428103fd"
+    },
+    "assets/readme/sec-04-light.svg": {
+      "captured_at": "2026-12-01T08:28:05+00:00",
+      "cmd": "section_plate.py '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme/sections.toml' --out '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme' --repo '/Users/tim/DEV/TTT I'\"'\"'M/portfolio'",
+      "commit": "6073542",
+      "inputs": [
+        {
+          "path": "assets/readme/sections.toml",
+          "sha256_8": "478b7ea8"
+        }
+      ],
+      "legacy": false,
+      "note": "section plates (paper)",
+      "sha256_8": "9dfca969"
+    },
+    "assets/readme/sec-05-dark.svg": {
+      "captured_at": "2026-12-01T08:28:05+00:00",
+      "cmd": "section_plate.py '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme/sections.toml' --out '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme' --repo '/Users/tim/DEV/TTT I'\"'\"'M/portfolio'",
+      "commit": "6073542",
+      "inputs": [
+        {
+          "path": "assets/readme/sections.toml",
+          "sha256_8": "478b7ea8"
+        }
+      ],
+      "legacy": false,
+      "note": "section plates (paper)",
+      "sha256_8": "a8e93417"
+    },
+    "assets/readme/sec-05-light.svg": {
+      "captured_at": "2026-12-01T08:28:05+00:00",
+      "cmd": "section_plate.py '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme/sections.toml' --out '/Users/tim/DEV/TTT I'\"'\"'M/portfolio/assets/readme' --repo '/Users/tim/DEV/TTT I'\"'\"'M/portfolio'",
+      "commit": "6073542",
+      "inputs": [
+        {
+          "path": "assets/readme/sections.toml",
+          "sha256_8": "478b7ea8"
+        }
+      ],
+      "legacy": false,
+      "note": "section plates (paper)",
+      "sha256_8": "7e66a496"
+    }
+  },
+  "version": 1
+}

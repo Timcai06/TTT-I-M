@@ -1,0 +1,21 @@
+{
+  "plate": "FIG. 3 — LANDING JS CHUNK DECOMPOSITION",
+  "metric": "GZIP KB",
+  "unit": " KB",
+  "baseline": 0,
+  "xmin": 0,
+  "xmax": 250,
+  "source": "apps/landing/dist/assets @{sha}",
+  "rows": [
+    { "label": "three-core (WebGL)", "value": 231.0 },
+    { "label": "react-vendor", "value": 57.6 },
+    { "label": "gsap-vendor", "value": 51.7 },
+    { "label": "react-three-fiber", "value": 48.0 },
+    { "label": "index (Hero eager)", "value": 46.2, "ours": true },
+    { "label": "archiveRoute (lazy)", "value": 26.6 },
+    { "label": "ProjectCaseDialog", "value": 18.9 },
+    { "label": "photoswipe.esm", "value": 16.5 },
+    { "label": "layout / Pretext", "value": 15.6 },
+    { "label": "frame (chapter)", "value": 11.2 }
+  ]
+}
